@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="dashboard">
+    <header class="top-bar">
+      <div>
+        <h1>Weather Dashboard</h1>
+        <p class="subtitle">Live weather &amp; sky clarity</p>
+      </div>
+      <button id="unitToggle" type="button" class="unit-btn">°C / °F</button>
+    </header>
+
+    <form id="searchForm" class="search-box">
+      <input
+        type="text"
+        id="cityInput"
+        placeholder="Enter city (e.g., Cairo, Oslo, London)"
+        required
+      />
+      <button type="submit">Search</button>
+    </form>
+
+    <p id="status" class="status"></p>
+
+    <section id="weatherCard" class="card hidden">
+      <div class="city-row">
+        <h2 id="cityName">--</h2>
+        <span id="tempValue" class="temp">--</span>
+      </div>
+
+      <div class="metrics">
+        <div class="metric">
+          <span>Feels like</span>
+          <strong id="feelsLike">--</strong>
+        </div>
+        <div class="metric">
+          <span>Humidity</span>
+          <strong id="humidity">--</strong>
+        </div>
+        <div class="metric">
+          <span>Wind</span>
+          <strong id="windSpeed">--</strong>
+        </div>
+        <div class="metric">
+          <span>Stargazing</span>
+          <strong id="skyNote">--</strong>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
